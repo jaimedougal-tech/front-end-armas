@@ -1,207 +1,366 @@
-/* Estilos para el encabezado (header) */
-header {
-    background-color: #2c3e50; /* Un color de fondo oscuro (azul grisáceo) */
-    color: white; /* Color de la fuente blanco para que resalte */
-    font-family: 'Arial', sans-serif; /* Cambiamos el tipo de fuente */
-    text-align: center; /* Centramos el texto y la imagen */
-    padding: 20px; /* Le damos un poco de espacio interior (aire) */
+* {
+    box-sizing: border-box;
 }
 
-/* Estilos para el pie de página (footer) */
-footer {
-    background-color: #34495e; /* Un tono un poco más claro para el fondo */
-    color: #ecf0f1; /* Un color blanco humo para la fuente */
-    font-family: 'Arial', sans-serif; 
-    text-align: center;
-    padding: 15px;
-    margin-top: 30px; /* Empuja el pie de página hacia abajo para separarlo del resto */
+html {
+    scroll-behavior: smooth;
 }
 
-/* --- ESTILOS PARA EL MENÚ DE NAVEGACIÓN --- */
-
-/* 1. Fondo del menú */
-nav {
-    background-color: #e67e22; /* Color de fondo naranja (puedes cambiarlo si quieres) */
-    padding: 10px 0; /* Un poco de espacio arriba y abajo */
-}
-
-/* 2. Quitar las viñetas a la lista desordenada */
-.nav-list {
-    list-style: none; /* Esta es la propiedad que quita los puntitos negros */
-    margin: 0;
-    padding: 0;
-    text-align: center; /* Centramos el menú en la pantalla */
-}
-
-/* Hacemos que los elementos de la lista se coloquen uno al lado del otro */
-.nav-list li {
-    display: inline-block; 
-    margin: 0 15px; /* Espacio entre cada botón del menú */
-}
-
-/* 3. Quitar el subrayado a los enlaces y cambiarles el color */
-.nav-list a {
-    text-decoration: none; /* Esta es la propiedad que quita la línea debajo del texto */
-    color: white; /* Color del texto del enlace */
-    font-family: 'Arial', sans-serif;
-    font-weight: bold; /* Ponemos la letra en negrita */
-}
-
-/* Opcional: Efecto visual cuando pasas el mouse por encima del enlace */
-.nav-list a:hover {
-    color: #2c3e50; /* Cambia a color oscuro al pasar el cursor */
-}
-/* Estilos generales para toda la página */
 body {
     font-family: 'Poppins', sans-serif;
-    margin: 0; /* Aprovechamos para quitar los bordes blancos que los navegadores ponen por defecto */
+    margin: 0;
+    background-color: #f8f9fa;
+    color: #2c3e50;
+    line-height: 1.5;
 }
-/* Confirmamos los fondos personalizados del header y footer */
+
+/* Foco para teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #e67e22;
+    outline-offset: 2px;
+}
+
+/* Header y footer */
 header {
-    background-color: #2c3e50; 
-    color: white;
+    background-color: #2c3e50;
+    color: #ffffff;
     text-align: center;
     padding: 20px;
 }
 
+header h1 {
+    margin: 10px 0 0;
+    font-size: 1.8rem;
+}
+
 footer {
-    background-color: #34495e; 
+    background-color: #34495e;
     color: #ecf0f1;
     text-align: center;
     padding: 20px;
     margin-top: 30px;
 }
 
-/* --- ESTILOS PARA LOS ICONOS DE REDES SOCIALES --- */
 .redes-sociales {
-    margin-top: 15px; /* Separa los iconos del texto de tu nombre */
+    margin-top: 15px;
 }
 
 .redes-sociales a {
-    color: white; /* Color inicial de los iconos */
-    font-size: 24px; /* Tamaño del icono */
-    margin: 0 15px; /* Espacio entre los iconos */
-    text-decoration: none; /* Quita el subrayado del enlace */
-    transition: color 0.3s ease; /* Hace que el cambio de color sea suave */
+    color: #ffffff;
+    font-size: 24px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-/* Efecto al pasar el mouse por encima (Hover) */
 .redes-sociales a:hover {
-    color: #e67e22; /* Cambia al color naranja de tu menú de navegación */
+    color: #e67e22;
 }
-/* --- ESTILOS PARA LAS TARJETAS DE PRODUCTO --- */
 
+/* Menú de navegación */
+nav {
+    background-color: #e67e22;
+    padding: 14px 16px;
+}
+
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-list a:hover {
+    color: #2c3e50;
+}
+
+/* Sección inicio con fondo degradado */
+.seccion-inicio {
+    background: linear-gradient(135deg, #eef2f7 0%, #dce4ee 100%);
+    text-align: center;
+    padding: 36px 20px;
+}
+
+.seccion-inicio video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+
+/* Productos con Flexbox */
 .productos {
     text-align: center;
-    padding: 20px;
+    padding: 36px 20px;
 }
 
-/* Flexbox para alinear las tarjetas una al lado de la otra */
 .contenedor-tarjetas {
     display: flex;
     justify-content: center;
-    gap: 30px; /* Espacio entre cada tarjeta */
-    flex-wrap: wrap; /* Si la pantalla es pequeña, las tarjetas bajan a la siguiente línea */
-    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 24px;
 }
 
-/* Estilo individual de cada tarjeta (article) */
 .tarjeta {
-    background-color: white;
+    background-color: #ffffff;
     border: 1px solid #ddd;
-    border-radius: 10px; /* Bordes redondeados */
+    border-radius: 10px;
     padding: 20px;
-    width: 280px; /* Ancho fijo para todas las tarjetas */
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Una sombra suave para dar efecto 3D */
-    transition: transform 0.3s ease; /* Transición suave para cuando pasemos el mouse */
+    width: 290px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
 }
 
-/* Efecto para que la tarjeta "salte" un poquito al pasar el cursor */
 .tarjeta:hover {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
 }
 
-/* Estilo de la imagen del producto */
 .img-producto {
     width: 100%;
-    height: auto;
-    border-radius: 5px;
-    margin-bottom: 15px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 14px;
 }
 
-/* Como aplicamos Poppins al body, el h3 ya hereda la fuente externa. 
-   Solo le damos un color oscuro. */
 .tarjeta h3 {
     color: #2c3e50;
-    margin-bottom: 10px;
+    margin: 0 0 10px;
 }
 
 .tarjeta p {
-    font-size: 14px;
+    font-size: 0.9rem;
     color: #555;
-    margin-bottom: 15px;
+    margin: 0 0 14px;
 }
 
-/* Precio destacado en color naranja y más grande */
 .precio {
-    font-size: 24px !important;
-    font-weight: bold;
+    font-size: 1.4rem !important;
+    font-weight: 700;
     color: #e67e22 !important;
 }
 
-/* Estilos del botón Agregar al carrito */
 .btn-carrito {
     background-color: #2c3e50;
-    color: white;
+    color: #ffffff;
     border: none;
     padding: 12px;
-    width: 100%; /* El botón ocupa todo el ancho de la tarjeta */
-    border-radius: 5px;
-    font-size: 16px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 1rem;
     font-family: 'Poppins', sans-serif;
+    font-weight: 600;
     cursor: pointer;
     transition: background-color 0.3s ease;
 }
 
-/* El ícono de Font Awesome dentro del botón */
 .btn-carrito i {
-    margin-right: 8px; /* Separa un poquito el carrito del texto */
+    margin-right: 8px;
 }
 
-/* Hover del botón */
 .btn-carrito:hover {
-    background-color: #e67e22; /* Cambia a naranja al pasar el mouse */
-}
-/* --- ESTILOS PARA EL MENÚ DE NAVEGACIÓN (Actualizado con Flexbox) --- */
-
-nav {
-    background-color: #e67e22; /* Fondo del menú */
-    padding: 15px 0; /* Espacio arriba y abajo */
+    background-color: #e67e22;
 }
 
-/* Aplicamos Flexbox a la lista */
-.nav-list {
-    list-style: none; /* Quitamos las viñetas */
-    margin: 0;
-    padding: 0;
-    
-    /* Magia de Flexbox: */
-    display: flex; 
-    justify-content: space-around; /* Distribuye los enlaces con espacio igual entre ellos */
-    align-items: center; /* Los centra verticalmente */
+/* Carrito */
+.seccion-carrito {
+    max-width: 820px;
+    background-color: #ffffff;
+    color: #2c3e50;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 28px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
 
-/* Los enlaces (<a>) dentro de la lista */
-.nav-list a {
-    text-decoration: none; /* Quitamos el subrayado */
-    color: white; /* Color del texto */
+.item-carrito-compacto {
+    max-width: 720px;
+    margin: 0 auto 8px;
+    padding: 8px 14px !important;
+    background-color: #ffffff;
+    color: #2c3e50;
+    font-size: 0.9rem;
+}
+
+.item-carrito-compacto strong {
+    color: #2c3e50;
+}
+
+/* Reseñas con Grid */
+.resenas {
+    padding: 36px 20px;
+    background-color: #ffffff;
+}
+
+.resenas h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.grid-resenas {
+    max-width: 1000px;
+    margin: 24px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card-resena {
+    background-color: #f8f9fa;
+    border: 1px solid #e0e6ed;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card-resena h3 {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+}
+
+.estrellas {
+    color: #e67e22;
+    margin: 0 0 10px;
+    font-size: 1rem;
+}
+
+/* Contacto */
+.contacto {
+    padding: 36px 20px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.contacto h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+#miformulario {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.campo-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.campo-form input,
+.campo-form textarea {
     font-family: 'Poppins', sans-serif;
-    font-weight: bold;
-    font-size: 18px; /* Un poquito más grande para que se lea mejor */
-    transition: color 0.3s ease;
+    font-size: 1rem;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    width: 100%;
 }
 
-/* Efecto Hover */
-.nav-list a:hover {
-    color: #2c3e50; 
+.btn-enviar {
+    background-color: #e67e22;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #2c3e50;
+}
+
+.mensaje-estado {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+/* Mensajes recibidos */
+.mensajes-recibidos {
+    padding: 24px 20px 36px;
+    max-width: 960px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.mensajes-recibidos h2 {
+    text-align: center;
+}
+
+.mensajes-recibidos th,
+.mensajes-recibidos td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+}
+
+th {
+    background-color: #2c3e50;
+    color: #ffffff;
+}
+
+.fila-aviso {
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+/* Responsive para pantallas chicas */
+@media (max-width: 768px) {
+    .grid-resenas {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto {
+        padding: 24px 12px;
+    }
+
+    #miformulario {
+        padding: 18px;
+    }
+
+    .btn-enviar {
+        width: 100%;
+    }
 }

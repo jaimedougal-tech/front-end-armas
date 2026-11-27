@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Pistola Táctica 9mm",
+    "price": 550,
+    "image": "pistola.png",
+    "description": "Diseño compacto y ergonómico, ideal para defensa personal y tiro deportivo. Alta precisión."
+  },
+  {
+    "id": 2,
+    "title": "Rifle Semiautomático AR",
+    "price": 1200,
+    "image": "rifle.png",
+    "description": "Plataforma versátil con rieles para accesorios tácticos. Calibre 5.56 NATO. Incluye mira óptica."
+  },
+  {
+    "id": 3,
+    "title": "Escopeta Táctica Cal. 12",
+    "price": 480,
+    "image": "escopeta.png",
+    "description": "Fiabilidad extrema en situaciones de defensa. Culata ajustable y capacidad de 7+1 cartuchos."
+  }
+]
